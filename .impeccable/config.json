@@ -1,0 +1,19 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "mona sans",
+        "createdAt": "2026-12-08T06:14:43.033Z",
+        "reason": "agent decision: Mona Sans chosen deliberately for its variable width axis (font-stretch display), recorded in the direction contract; not in the rule's named list"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "georgia",
+        "createdAt": "2026-12-08T11:37:22.930Z"
+      }
+    ]
+  }
+}

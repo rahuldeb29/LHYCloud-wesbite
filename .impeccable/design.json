@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T06:23:56+00:00",
+  "title": "Design System: LHYcloud",
+  "extensions": {
+    "colorMeta": {
+      "orange": {
+        "role": "primary",
+        "displayName": "LHYcloud Signal Orange",
+        "canonical": "#FF5821",
+        "tonalRamp": [
+          "#5C1A04",
+          "#8F2A08",
+          "#C2410C",
+          "#F04A13",
+          "#FF5821",
+          "#FF8A60",
+          "#FFE6DA",
+          "#FFF4EE"
+        ]
+      },
+      "orange-hover": {
+        "role": "primary",
+        "displayName": "Pressed Orange",
+        "canonical": "#F04A13"
+      },
+      "orange-ink": {
+        "role": "primary",
+        "displayName": "Ember Ink",
+        "canonical": "#C2410C"
+      },
+      "orange-on-dark": {
+        "role": "primary",
+        "displayName": "Ember on Navy",
+        "canonical": "#FF8A60"
+      },
+      "orange-soft": {
+        "role": "primary",
+        "displayName": "Ember Halo",
+        "canonical": "#FFE6DA"
+      },
+      "orange-wash": {
+        "role": "primary",
+        "displayName": "Ember Wash",
+        "canonical": "#FFF4EE"
+      },
+      "navy-900": {
+        "role": "secondary",
+        "displayName": "Deep Harbour Navy",
+        "canonical": "#0E1A2B",
+        "tonalRamp": [
+          "#08111E",
+          "#0E1A2B",
+          "#132238",
+          "#182A43",
+          "#22385A",
+          "#33507A",
+          "#7D90AE",
+          "#A9B8CF",
+          "#CED8E6"
+        ]
+      },
+      "navy-950": {
+        "role": "secondary",
+        "displayName": "Night Navy",
+        "canonical": "#08111E"
+      },
+      "navy-850": {
+        "role": "secondary",
+        "displayName": "Navy 850",
+        "canonical": "#132238"
+      },
+      "navy-800": {
+        "role": "secondary",
+        "displayName": "Navy 800",
+        "canonical": "#182A43"
+      },
+      "navy-700": {
+        "role": "secondary",
+        "displayName": "Navy 700",
+        "canonical": "#22385A"
+      },
+      "navy-600": {
+        "role": "secondary",
+        "displayName": "Navy 600",
+        "canonical": "#33507A"
+      },
+      "navy-400": {
+        "role": "secondary",
+        "displayName": "Navy 400",
+        "canonical": "#7D90AE"
+      },
+      "navy-300": {
+        "role": "secondary",
+        "displayName": "Navy 300",
+        "canonical": "#A9B8CF"
+      },
+      "navy-200": {
+        "role": "secondary",
+        "displayName": "Navy 200",
+        "canonical": "#CED8E6"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0E1A2B"
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Slate Body",
+        "canonical": "#33435A"
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Slate Quiet",
+        "canonical": "#56667D"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#CDD5E0",
+          "#E1E6ED",
+          "#EAEEF3",
+          "#F4F6F9",
+          "#FFFFFF"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "#F4F6F9"
+      },
+      "paper-3": {
+        "role": "neutral",
+        "displayName": "Fog",
+        "canonical": "#EAEEF3"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#E1E6ED"
+      },
+      "line-2": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#CDD5E0"
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "On-dark",
+        "canonical": "#F3F6FA"
+      },
+      "on-dark-2": {
+        "role": "neutral",
+        "displayName": "On-dark Body",
+        "canonical": "#B7C4D8"
+      },
+      "on-dark-3": {
+        "role": "neutral",
+        "displayName": "On-dark Quiet",
+        "canonical": "#8A9BB5"
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Dark Hairline",
+        "canonical": "rgb(169 184 207 / .16)"
+      },
+      "line-dark-2": {
+        "role": "neutral",
+        "displayName": "Dark Rule",
+        "canonical": "rgb(169 184 207 / .28)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline and closing call-to-action headline. Stretch 105% below 720px."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2 and the 404 headline."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Product names and solution panel titles."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Default h3 and readout headings."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero description, section-head paragraphs, closing band copy; max 56 to 60ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Nav links, buttons, feature lists, tables, footer."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Table headers, footer column heads, menu group labels, chips. Sentence case, no tracking."
+      },
+      "mono-figure": {
+        "displayName": "Mono Figure",
+        "purpose": "Product prices, readout totals, platform-strip figures."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Specs, readout values, price-table amounts, code."
+      }
+    },
+    "shadows": [
+      {
+        "name": "rest",
+        "value": "0 1px 2px rgb(14 26 43 / .06), 0 4px 12px -4px rgb(14 26 43 / .08)",
+        "purpose": "Price table frame, selected tax-switch segment."
+      },
+      {
+        "name": "lift",
+        "value": "0 2px 4px rgb(14 26 43 / .06), 0 18px 40px -12px rgb(14 26 43 / .22)",
+        "purpose": "Product card hover, floating server and deploy cards, preference menus."
+      },
+      {
+        "name": "float",
+        "value": "0 4px 8px rgb(8 17 30 / .18), 0 40px 80px -24px rgb(8 17 30 / .5)",
+        "purpose": "Workbench and terminal."
+      },
+      {
+        "name": "primary-glow",
+        "value": "0 1px 0 rgb(255 255 255 / .25) inset, 0 6px 16px -6px rgb(255 88 33 / .55)",
+        "purpose": "Primary orange buttons only."
+      },
+      {
+        "name": "header-scrolled",
+        "value": "0 8px 24px -18px rgb(14 26 43 / .35)",
+        "purpose": "Sticky header once the page scrolls."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Arrow nudges, tab underline, card lift, panel and menu entry."
+      },
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2, .7, .2, 1)",
+        "purpose": "Colour and border state transitions (0.2s), blink and pulse."
+      },
+      {
+        "name": "state-transition",
+        "value": "0.2s",
+        "purpose": "Buttons, links, tabs, menus."
+      },
+      {
+        "name": "card-lift",
+        "value": "transform .4s ease-out, translateY(-3px)",
+        "purpose": "Product card hover."
+      },
+      {
+        "name": "cloud-drift",
+        "value": "22 to 32s ease-in-out infinite alternate, translate -14px to 18px",
+        "purpose": "Hero edge clouds."
+      },
+      {
+        "name": "square-blink",
+        "value": "4.8s, opacity to .15 at 80%",
+        "purpose": "Selected pixel-cloud squares."
+      },
+      {
+        "name": "wire-flow",
+        "value": "1.2s linear infinite, dashoffset -18",
+        "purpose": "Live isometric wires."
+      },
+      {
+        "name": "status-pulse",
+        "value": "2s, 0 to 9px orange ring",
+        "purpose": "Workbench live status dot."
+      },
+      {
+        "name": "capture-freeze",
+        "value": ".capture * { animation: none; transition: none }",
+        "purpose": "?capture query flag freezes all motion for screenshots."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: no-preference",
+        "purpose": "Gate for every ambient animation."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "nav",
+        "value": "1180px"
+      },
+      {
+        "name": "stack",
+        "value": "1024px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      }
+    ],
+    "isoFaces": {
+      "light": {
+        "line": "#33507A",
+        "white": [
+          "#FFFFFF",
+          "#E9EEF5",
+          "#C9D4E3"
+        ],
+        "navy": [
+          "#33507A",
+          "#182A43",
+          "#0E1A2B"
+        ],
+        "orange": [
+          "#FF7A4D",
+          "#FF5821",
+          "#D9400F"
+        ]
+      },
+      "navyRegion": {
+        "line": "#4C6A96",
+        "white": [
+          "#2A4468",
+          "#1A2E4A",
+          "#132238"
+        ]
+      },
+      "workbench": {
+        "line": "#5A7AA8",
+        "white": [
+          "#2E4A72",
+          "#1C3150",
+          "#14253D"
+        ],
+        "navy": [
+          "#F3F6FA",
+          "#CED8E6",
+          "#A9B8CF"
+        ]
+      },
+      "order": "top, left, right"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main sign-up action in a view.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Get started <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 20px;border:1px solid transparent;border-radius:10px;font-family:\"Mona Sans\",system-ui,sans-serif;font-size:.9375rem;font-weight:600;letter-spacing:-.005em;text-decoration:none;transition:background-color .2s cubic-bezier(.2,.7,.2,1),border-color .2s,transform .2s}.ds-btn svg{width:16px;height:16px;transition:transform .25s cubic-bezier(.16,1,.3,1)}.ds-btn:hover svg{transform:translateX(3px)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #FF5821;outline-offset:3px}.ds-btn-primary{background:#FF5821;color:#fff;box-shadow:0 1px 0 rgb(255 255 255 / .25) inset,0 6px 16px -6px rgb(255 88 33 / .55)}.ds-btn-primary:hover{background:#F04A13}"
+    },
+    {
+      "name": "Navy Button",
+      "kind": "button",
+      "refersTo": "button-navy",
+      "description": "Secondary solid action on white; primary action on the orange band.",
+      "html": "<a class=\"ds-btn-navy\" href=\"#\">Configure a VPS</a>",
+      "css": ".ds-btn-navy{display:inline-flex;align-items:center;height:46px;padding:0 20px;border-radius:10px;background:#0E1A2B;color:#fff;font-family:\"Mona Sans\",system-ui,sans-serif;font-size:.9375rem;font-weight:600;text-decoration:none;transition:background-color .2s}.ds-btn-navy:hover{background:#22385A}.ds-btn-navy:focus-visible{outline:2px solid #FF5821;outline-offset:3px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action beside a primary button on white.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Explore products</a>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;height:46px;padding:0 20px;border:1px solid #CDD5E0;border-radius:10px;background:#fff;color:#0E1A2B;font-family:\"Mona Sans\",system-ui,sans-serif;font-size:.9375rem;font-weight:600;text-decoration:none;transition:border-color .2s}.ds-btn-outline:hover{border-color:#0E1A2B}.ds-btn-outline:focus-visible{outline:2px solid #FF5821;outline-offset:3px}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Inline action with a sliding arrow; orange-ink on white.",
+      "html": "<a class=\"ds-text-link\" href=\"#\"><span>See pricing</span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-text-link{display:inline-flex;align-items:center;gap:8px;font-family:\"Mona Sans\",system-ui,sans-serif;font-size:.9375rem;font-weight:600;color:#C2410C;text-decoration:none}.ds-text-link svg{width:16px;height:16px;transition:transform .25s cubic-bezier(.16,1,.3,1)}.ds-text-link:hover svg{transform:translateX(3px)}.ds-text-link:hover span{text-decoration:underline;text-underline-offset:.25em}.ds-text-link:focus-visible{outline:2px solid #FF5821;outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Navigation Link",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Header navigation item.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link\" href=\"#\">Products</a><a class=\"ds-nav-link\" href=\"#\">Solutions</a><a class=\"ds-nav-link\" href=\"#\">Pricing</a></nav>",
+      "css": ".ds-nav{display:flex;gap:2px;font-family:\"Mona Sans\",system-ui,sans-serif}.ds-nav-link{display:inline-flex;align-items:center;height:40px;padding:0 12px;border-radius:6px;font-size:.9375rem;font-weight:550;color:#33435A;text-decoration:none;transition:color .2s,background-color .2s}.ds-nav-link:hover{color:#0E1A2B;background:#F4F6F9}.ds-nav-link:focus-visible{outline:2px solid #FF5821;outline-offset:3px}"
+    },
+    {
+      "name": "Tax Switch",
+      "kind": "input",
+      "refersTo": "segmented-switch",
+      "description": "Segmented tax-region control that re-prices the table live.",
+      "html": "<div class=\"ds-switch\" role=\"group\"><button aria-pressed=\"true\">India 18%</button><button aria-pressed=\"false\">Others 0%</button></div>",
+      "css": ".ds-switch{display:inline-grid;grid-auto-flow:column;gap:2px;padding:3px;border-radius:10px;background:#F4F6F9;border:1px solid #E1E6ED;font-family:\"Mona Sans\",system-ui,sans-serif}.ds-switch button{height:34px;padding:0 14px;border:0;border-radius:7px;background:none;font:inherit;font-size:.8125rem;font-weight:600;color:#33435A;cursor:pointer;transition:background-color .2s,color .2s,box-shadow .2s}.ds-switch button:hover{color:#0E1A2B}.ds-switch button[aria-pressed=\"true\"]{background:#fff;color:#0E1A2B;box-shadow:0 1px 2px rgb(14 26 43 / .06),0 4px 12px -4px rgb(14 26 43 / .08)}.ds-switch button:focus-visible{outline:2px solid #FF5821;outline-offset:3px}"
+    },
+    {
+      "name": "Built-with Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Technology chip inside navy regions.",
+      "html": "<div class=\"ds-chips\"><span>Nginx</span><span>Laravel</span><span>MySQL</span></div>",
+      "css": ".ds-chips{display:flex;flex-wrap:wrap;gap:6px;padding:16px;background:#0E1A2B;font-family:\"Mona Sans\",system-ui,sans-serif}.ds-chips span{font-size:.8125rem;padding:4px 10px;border-radius:99px;border:1px solid rgb(169 184 207 / .28);color:#B7C4D8}"
+    },
+    {
+      "name": "Product Card",
+      "kind": "card",
+      "refersTo": "product-card",
+      "description": "Side product card with square bullets, mono price and lift on hover.",
+      "html": "<article class=\"ds-product\"><h3>Load Balancers</h3><ul><li>TCP, HTTP and HTTPS</li><li>TLS termination</li></ul><footer><p>From <strong>$10</strong> /mo</p><a href=\"#\">Learn more</a></footer></article>",
+      "css": ".ds-product{display:grid;gap:12px;max-width:360px;padding:30px;border:1px solid #E1E6ED;border-radius:22px;background:#fff;font-family:\"Mona Sans\",system-ui,sans-serif;color:#0E1A2B;transition:transform .4s cubic-bezier(.16,1,.3,1),box-shadow .4s cubic-bezier(.16,1,.3,1)}.ds-product:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgb(14 26 43 / .06),0 18px 40px -12px rgb(14 26 43 / .22)}.ds-product h3{margin:0;font-size:1.75rem;font-weight:700;font-stretch:110%;letter-spacing:-.03em}.ds-product ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.9375rem;color:#33435A}.ds-product li{display:flex;gap:10px}.ds-product li::before{content:\"\";flex-shrink:0;width:7px;height:7px;margin-top:.55em;border-radius:2px;background:#FF5821}.ds-product footer{display:flex;justify-content:space-between;align-items:center;padding-top:18px;border-top:1px solid #E1E6ED}.ds-product p{margin:0;font-size:.9375rem;color:#56667D}.ds-product strong{font-family:\"JetBrains Mono\",ui-monospace,monospace;font-size:1.5rem;font-weight:500;color:#0E1A2B;letter-spacing:-.02em}.ds-product a{font-weight:600;font-size:.9375rem;color:#C2410C;text-decoration:none}.ds-product a:hover{text-decoration:underline}"
+    },
+    {
+      "name": "Pixel Cloud",
+      "kind": "custom",
+      "refersTo": "pixel-cloud",
+      "description": "The logo's cloud dissolving into squares; hot squares orange. Decorative, edge-placed.",
+      "html": "<svg class=\"ds-pixel-cloud\" viewBox=\"0 0 240 140\" aria-hidden=\"true\"><path class=\"arc\" d=\"M40 112C14 112 8 80 30 72C24 46 52 32 72 44C82 16 124 10 140 36\"/><path class=\"arc\" d=\"M58 66C62 56 72 52 82 56\"/><rect class=\"hot\" x=\"148\" y=\"28\" width=\"15\" height=\"15\" rx=\"1\"/><rect class=\"hot\" x=\"170\" y=\"46\" width=\"11\" height=\"11\" rx=\"1\"/><rect class=\"sq\" x=\"151\" y=\"58\" width=\"10\" height=\"10\" rx=\"1\"/><rect class=\"sq\" x=\"186\" y=\"30\" width=\"8\" height=\"8\" rx=\"1\"/><rect class=\"sq\" x=\"190\" y=\"62\" width=\"8\" height=\"8\" rx=\"1\"/><rect class=\"sq\" x=\"172\" y=\"76\" width=\"9\" height=\"9\" rx=\"1\"/><rect class=\"sq\" x=\"206\" y=\"50\" width=\"6\" height=\"6\" rx=\"1\"/><rect class=\"sq\" x=\"204\" y=\"80\" width=\"5\" height=\"5\" rx=\"1\"/><rect class=\"sq\" x=\"222\" y=\"66\" width=\"4\" height=\"4\" rx=\"1\"/><rect class=\"sq\" x=\"190\" y=\"94\" width=\"4\" height=\"4\" rx=\"1\"/><path class=\"wave\" d=\"M22 124C64 108 118 134 182 114\"/><path class=\"wave\" d=\"M60 132C96 124 130 132 160 126\" style=\"opacity:.4\"/></svg>",
+      "css": ".ds-pixel-cloud{width:240px;overflow:visible}.ds-pixel-cloud .arc{fill:none;stroke:#CED8E6;stroke-width:2;stroke-linecap:round}.ds-pixel-cloud .sq{fill:#CED8E6}.ds-pixel-cloud .hot{fill:#FF5821}.ds-pixel-cloud .wave{fill:none;stroke:#FF5821;stroke-width:2;stroke-linecap:round;opacity:.7}"
+    },
+    {
+      "name": "Terminal",
+      "kind": "custom",
+      "refersTo": "terminal",
+      "description": "Navy code window; orange prompt, mono at 13.5px.",
+      "html": "<div class=\"ds-term\"><div class=\"bar\"><i></i><i></i><i></i></div><pre><span class=\"c\"># connect to your server</span>\n<span class=\"p\">$</span> <span class=\"k\">ssh root@203.0.113.10</span></pre></div>",
+      "css": ".ds-term{max-width:480px;border-radius:16px;background:#0E1A2B;color:#F3F6FA;overflow:hidden;box-shadow:0 4px 8px rgb(8 17 30 / .18),0 40px 80px -24px rgb(8 17 30 / .5)}.ds-term .bar{display:flex;gap:6px;align-items:center;height:46px;padding:0 16px;background:#08111E;border-bottom:1px solid rgb(169 184 207 / .16)}.ds-term .bar i{width:10px;height:10px;border-radius:50%;background:#22385A}.ds-term pre{margin:0;padding:22px 24px;font-family:\"JetBrains Mono\",ui-monospace,monospace;font-variant-ligatures:none;font-size:13.5px;line-height:1.85;white-space:pre-wrap}.ds-term .c{color:#8A9BB5}.ds-term .p{color:#FF5821}.ds-term .k{color:#FFB599}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Dissolving Cloud",
+    "overview": "The LHYcloud logo is an open cloud arc that breaks into small squares. The whole system grows from that mark. Pixel-square clusters and line-drawn clouds are the decorative language. Infrastructure is drawn as precise isometric hardware: navy boxes, white chassis, orange LEDs and dashed orange wires carrying live traffic. Every illustration is hand-built SVG, projected through one helper (`App\\Support\\Iso`), so all hardware shares one 30-degree grid and one face-shading scheme.\n\nThe ground is white. Deep navy does not appear as a sprinkled accent. It takes over whole regions: the solutions stage, the dark product card, the infrastructure workbench, the terminal and the footer. Orange is scarce and functional. It marks what you can do (primary buttons, links) and what is live (LEDs, pulses, flowing wires, the \"hot\" squares in a cloud). Type is Mona Sans throughout, set wide (font-stretch 108 to 125 percent) and tightly tracked for display, with JetBrains Mono kept for prices, specs and code. The result is dense, engineered and calm: a spec sheet with presence, not a gradient-and-glow cloud brochure.\n\nContent is always visible. Scroll-reveal was deliberately removed, so no section waits on an intersection observer to appear. Motion is ambient and small: clouds drift at the hero edges, a few squares blink, wires flow, the workbench status pulses. All of it sits behind `prefers-reduced-motion: no-preference`. The `?capture` query flag adds a `.capture` class to `<html>` and freezes every animation and transition for stable screenshots.",
+    "keyCharacteristics": [
+      "White ground; navy owns whole regions; orange only for action and live state.",
+      "The logo's cloud dissolving into pixel squares is the single recurring motif.",
+      "Isometric hand-built SVG hardware on one shared projection.",
+      "Wide, tightly tracked Mona Sans display; JetBrains Mono only for figures, specs and code.",
+      "Orange hero field on every page (owner's decision, 9 Dec 2026), with the white pixel cloud at the outer edges and the field dissolving into the white page in squares. The homepage hero is centred, has no image and carries the live billing meter.",
+      "No scroll-reveal; ambient motion only, fully gated by reduced-motion and frozen by `?capture`."
+    ],
+    "rules": [
+      {
+        "name": "The Signal Rule",
+        "body": "Orange means \"act\" or \"live\". A primary button, a link, an LED, a pulse, a flowing wire, a hot square. Never use it as a decorative fill, a card background or a heading colour. The only orange regions are the hero fields (home and inner pages) and the closing call-to-action band. On the orange hero, actions switch to navy and white and decoration is white line work with navy hot squares.",
+        "section": "colors"
+      },
+      {
+        "name": "The Whole-Region Rule",
+        "body": "Navy is applied to entire regions, never as a thin accent stripe or a tinted card among white cards. A navy region carries its own text ladder (on-dark, on-dark-2, on-dark-3), its own hairlines (line-dark) and its own link colour (orange-on-dark).",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink-Not-Orange Rule",
+        "body": "Orange text on white uses orange-ink, never the full brand orange.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tracking Floor Rule",
+        "body": "Tracking tightens as size grows and stops at -0.04em. Nothing is tracked tighter than the hero and closing display lines.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono-Means-Value Rule",
+        "body": "JetBrains Mono is used only for prices, specs, measured figures and code. Never for headings, labels or decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The Wide-Display Rule",
+        "body": "Headings at title size and above are set wide (font-stretch 108 to 115%; 125% only for the footer wordmark). Body and labels stay at normal width.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline-First Rule",
+        "body": "Separate with a 1px hairline or a tonal step before reaching for a shadow. Shadows belong to things that float or respond.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Three-Face Rule",
+        "body": "Isometric objects are shaded only through their top, left and right face tokens. Inside a navy region, the face tokens are re-themed on the container (white faces become navy, and in the workbench navy faces become light), so the same illustration reads correctly on both grounds.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep orange for actions and live state: buttons, links, LEDs, pulses, flowing wires, hot squares, focus.",
+      "**Do** give navy whole regions with their own text ladder and orange-on-dark links.",
+      "**Do** use orange-ink (#C2410C) for any orange text on white.",
+      "**Do** set headings in Mona Sans at font-stretch 108 to 115% with tracking no tighter than -0.04em.",
+      "**Do** put prices, specs, figures and code in JetBrains Mono with tabular figures and ligatures off.",
+      "**Do** draw infrastructure as isometric SVG through the shared projection helper and re-theme face tokens on dark containers.",
+      "**Do** use the pixel cloud as the decorative motif, at the edges of a composition.",
+      "**Do** gate every animation behind `prefers-reduced-motion: no-preference` and make sure the `?capture` flag freezes it.",
+      "**Do** use small rounded squares, not circles, for list bullets and fact markers."
+    ],
+    "donts": [
+      "**Don't** add scroll-reveal or any entrance animation that hides content until it scrolls into view.",
+      "**Don't** put a large image in the hero or move hero content off centre.",
+      "**Don't** use orange as a decorative fill, a card background or a heading colour; the hero fields and the closing band are the only orange regions.",
+      "**Don't** introduce a second display face or set labels in uppercase with letter-spacing.",
+      "**Don't** use JetBrains Mono for headings, labels or ornament.",
+      "**Don't** use stock photography or raster illustration where isometric SVG hardware can show the product.",
+      "**Don't** track text tighter than -0.04em."
+    ]
+  }
+}
